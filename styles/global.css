@@ -7,7 +7,8 @@
 * {
   margin: 0;
   padding: 0;
-  font: inherit; /* desconsidera/reseta todas as fontes */
+  font: inherit;
+  /* desconsidera/reseta todas as fontes */
 
   -webkit-font-smoothing: antialiased;
   -moz-osx-smoothing: grayscale;
@@ -16,10 +17,10 @@
 :root {
   --bg-color: #09090b;
   --surface-color: #18181B;
-  --stroke-color: #27272A; 
+  --stroke-color: #27272A;
   --text-color-primary: #F4F4F5;
-  --text-color-secondary: #A1A1AA; 
- 
+  --text-color-secondary: #A1A1AA;
+
   --brand-color-primary: #F7B733;
   --brand-color-secondary: #FC4A1A;
 
@@ -53,7 +54,9 @@ body {
   background-color: var(--bg-color);
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   line-height: 1.2;
   color: var(--text-color-primary);
   font-weight: var(--fw-bold);
@@ -78,22 +81,20 @@ a {
 }
 
 a:hover {
-  background: linear-gradient(
-    90deg,
-    var(--brand-color-secondary) 0%,
-    var(--brand-color-primary) 100%
-  );
+  background: linear-gradient(90deg,
+      var(--brand-color-secondary) 0%,
+      var(--brand-color-primary) 100%);
 
-  -webkit-background-clip:text;
+  -webkit-background-clip: text;
   background-clip: text;
-  color: transparent;
+  color: var(--text-color-primary);
 }
 
 ul [role="list"] {
   list-style: none;
 }
 
-@media (width >= 80em) {
+@media (width >=80em) {
   :root {
     --fs-lg: 2rem;
     --fs-xl: 3rem;
